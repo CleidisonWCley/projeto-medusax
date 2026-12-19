@@ -1,0 +1,10 @@
+admin
+root
+user
+test
+frank
+msfadmin
+administrator
+ftpuser
+webadmin
+guest
